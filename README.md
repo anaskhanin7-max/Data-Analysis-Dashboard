@@ -1,2 +1,4 @@
-# Data-Analysis-Dashboard
-I developed a comprehensive project in excel, create multiple dashboard and tables to analyze  The data. This process involved several stages, including data preprocessing, data  cleaning, And data visualization.
+# Vrinda-store-data-Analysis (Interactive Dashboard creation using MS excel)
+## Project Objective
+The vrinda store wants to create an annual sales report for 2022. So that the owner of the vrinda store 	
+Can understand their customer and grow more sales in 2023 & 2024.
