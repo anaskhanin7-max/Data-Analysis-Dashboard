@@ -27,3 +27,4 @@ Can understand their customer and grow more sales in 2023 & 2024.
 -	Merge all pivot tables into one dashboard and apply slicer to make dynamic 
 
 ## Dashboard 
+![screenshot (495).]( https://github.com/anaskhanin7-max/Data-Analysis-Dashboard/blob/main/Screenshot%202026-12-17%20165421.png)
