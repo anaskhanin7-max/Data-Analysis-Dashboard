@@ -28,3 +28,16 @@ Can understand their customer and grow more sales in 2023 & 2024.
 
 ## Dashboard 
 ![screenshot (495).]( https://github.com/anaskhanin7-max/Data-Analysis-Dashboard/blob/main/Screenshot%202026-12-17%20165421.png)
+
+## Project insight 
+-	Women customer more likely to buy products compared to men (~65%).
+-	The states of maharashtra, karnataka, uttar pradesh are the top 3 buyes.
+-	The adult age group (30-49yrs) is max contributing(~50%) and buys the most products.
+-	The maximum numbers of the products customer orders from Amazom, Flipkart, Myntra channels.
+-	More than 90% of the products delivered.
+-		 
+
+## Final conclusion:
+To improve the sales of vrinda store, a strategic marketing plan to focused on women ages 30-49 years
+Residing in maharashtra, karnataka, uttar pradesh should be implemented. This demographic represent a key consumer segment, as they often make significant household and lifestyle purchased. The approach should include targeted digitakl marketing campaigns and personalized promotion to capture their attention.
+
